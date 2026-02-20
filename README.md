@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi! I'm Abel Macías 👋
 
-<!--
-**AbelMaciasDev/AbelMaciasDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 1st-year Multiplatform App Development (DAM) student, passionate about solving problems through code and building a solid foundation in software engineering.
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🎓 Currently in my first year of a Higher Degree in Multiplatform App Development.
+- 💡 Focused on becoming a versatile Software Developer, with a strong interest in Backend and robust solutions.
+- 🌱 Current goal: Building a strong project portfolio (starting with mobile apps!) to master the full software lifecycle.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Languages & Tools
+Here is what I use on a daily basis:
+
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+*(Coming soon: Databases, APIs & Mobile frameworks)*
+
+### 📫 How to reach me
+- **Email:** Abel.Macias.dev@outlook.com
