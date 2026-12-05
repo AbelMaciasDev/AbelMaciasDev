@@ -16,7 +16,7 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 ## Sobre mí
 
 - 🎓 Actualmente cursando **2º de DAM (Desarrollo de Aplicaciones Multiplataforma)**.
-- 🎯 Enfocado en construir un **book de productos comerciales Open-Core** que resuelvan necesidades reales de PYMEs en Europa y América (más allá de los proyectos académicos típicos).
+- 🎯 Enfocado en construir un **book de productos comerciales Open-Core** que resuelvan necesidades reales de PYMEs a nivel internacional (más allá de los proyectos académicos típicos).
 - ⚙️ Me apasionan las arquitecturas sólidas: **APIs REST seguras con JWT**, **apps offline-first**, **trazabilidad criptográfica (SHA-256)**, **generación documental (PDF/QR)** e **integración práctica de IA**.
 - 🚀 Abierto a **prácticas (FCT), oportunidades junior en desarrollo Backend / Multiplataforma** y colaboraciones en proyectos B2B.
 
@@ -29,7 +29,7 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 
 | Capacidad | Detalle técnico |
 | :--- | :--- |
-| **🌍 Internacional (Europa y América)** | 6 idiomas (`ES / EN / PT / FR / DE / IT`) en interfaz, PDFs, CSV, auditoría e IA + multidivisa (`EUR / USD / GBP / MXN / BRL / CAD / CHF`). |
+| **🌍 Internacional y Global** | 6 idiomas (`ES / EN / PT / FR / DE / IT`) en interfaz, PDFs, CSV, auditoría e IA + multidivisa (`EUR / USD / GBP / MXN / BRL / CAD / CHF`). |
 | **🎙️ Asistente IA por Voz** | Dictado en obra (Web Speech API) conectado a **Gemini API** y motor local NLP para generar presupuestos cruzando el catálogo de tarifas. |
 | **🧾 Facturación VeriFactu-ready** | Conversión a factura correlativa encadenada con **SHA-256**, **código QR público de verificación** (Google ZXing) y envío en 1 clic por WhatsApp/Email. |
 | **🛡️ Fichaje Legal Inalterable** | Libro horario encadenado criptográficamente con auditoría de integridad en 1 clic y exportación CSV para inspección. |
