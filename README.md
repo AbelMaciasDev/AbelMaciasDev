@@ -8,6 +8,7 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 
 [![GitHub](https://img.shields.io/badge/GitHub-AbelMaciasDev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbelMaciasDev)
 [![Email](https://img.shields.io/badge/Email-Contacto-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Abel.Macias.dev@outlook.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abel_Mac%C3%ADas-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abel-mac%C3%ADas-cerrej%C3%B3n-a64468454/)
 
 </div>
 
@@ -63,4 +64,5 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 ## Contacto
 
 - 📧 **Email:** [Abel.Macias.dev@outlook.com](mailto:Abel.Macias.dev@outlook.com)
+- 🔗 **LinkedIn:** [linkedin.com/in/abel-macías-cerrejón-a64468454](https://www.linkedin.com/in/abel-mac%C3%ADas-cerrej%C3%B3n-a64468454/)
 - 💼 **GitHub:** [github.com/AbelMaciasDev](https://github.com/AbelMaciasDev)
