@@ -25,7 +25,7 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 
 ## Proyectos Estrella del Book
 
-### 🛠️ [FieldPilot](https://github.com/AbelMaciasDev/FieldPilot) · [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-10B981?style=flat-square)](https://github.com/AbelMaciasDev/FieldPilot/releases/tag/v1.0.0)
+### 🛠️ [FieldPilot](https://github.com/AbelMaciasDev/FieldPilot) · [![Release v1.1.0](https://img.shields.io/badge/Release-v1.1.0-10B981?style=flat-square)](https://github.com/AbelMaciasDev/FieldPilot/releases/tag/v1.1.0)
 **Copiloto de Campo Multiplataforma (Open-Core AGPL-3.0)** para empresas de oficios y servicios técnicos (climatización, fontanería, electricidad, reformas y mantenimiento).
 
 | Capacidad | Detalle técnico |
