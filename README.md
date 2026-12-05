@@ -1,19 +1,66 @@
-# Hi! I'm Abel Macías 👋
+<div align="center">
 
-👨‍💻 1st-year Multiplatform App Development (DAM) student, passionate about solving problems through code and building a solid foundation in software engineering.
+# Abel Macías
 
-### 🚀 About Me
-- 🎓 Currently in my first year of a Higher Degree in Multiplatform App Development.
-- 💡 Focused on becoming a versatile Software Developer, with a strong interest in Backend and robust solutions.
-- 🌱 Current goal: Building a strong project portfolio (starting with mobile apps!) to master the full software lifecycle.
+### Desarrollador de Aplicaciones Multiplataforma (2º DAM) · Backend, Mobile & SaaS B2B
 
-### 🛠️ Languages & Tools
-Here is what I use on a daily basis:
+Construyo **aplicaciones multiplataforma reales y software B2B listo para producción**, combinando arquitectura limpia en backend, apps nativas/híbridas e IA aplicada a problemas reales de negocio.
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+[![GitHub](https://img.shields.io/badge/GitHub-AbelMaciasDev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AbelMaciasDev)
+[![Email](https://img.shields.io/badge/Email-Contacto-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Abel.Macias.dev@outlook.com)
 
-*(Coming soon: Databases, APIs & Mobile frameworks)*
+</div>
 
-### 📫 How to reach me
-- **Email:** Abel.Macias.dev@outlook.com
+---
+
+## Sobre mí
+
+- 🎓 Actualmente cursando **2º de DAM (Desarrollo de Aplicaciones Multiplataforma)**.
+- 🎯 Enfocado en construir un **book de productos comerciales Open-Core** que resuelvan necesidades reales de PYMEs en Europa y América (más allá de los proyectos académicos típicos).
+- ⚙️ Me apasionan las arquitecturas sólidas: **APIs REST seguras con JWT**, **apps offline-first**, **trazabilidad criptográfica (SHA-256)**, **generación documental (PDF/QR)** e **integración práctica de IA**.
+- 🚀 Abierto a **prácticas (FCT), oportunidades junior en desarrollo Backend / Multiplataforma** y colaboraciones en proyectos B2B.
+
+---
+
+## Proyecto Estrella del Book
+
+### 🛠️ [FieldPilot](https://github.com/AbelMaciasDev/FieldPilot) · [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-10B981?style=flat-square)](https://github.com/AbelMaciasDev/FieldPilot/releases/tag/v1.0.0)
+**Copiloto de Campo Multiplataforma (Open-Core AGPL-3.0)** para empresas de oficios y servicios técnicos (climatización, fontanería, electricidad, reformas y mantenimiento).
+
+| Capacidad | Detalle técnico |
+| :--- | :--- |
+| **🌍 Internacional (Europa y América)** | 6 idiomas (`ES / EN / PT / FR / DE / IT`) en interfaz, PDFs, CSV, auditoría e IA + multidivisa (`EUR / USD / GBP / MXN / BRL / CAD / CHF`). |
+| **🎙️ Asistente IA por Voz** | Dictado en obra (Web Speech API) conectado a **Gemini API** y motor local NLP para generar presupuestos cruzando el catálogo de tarifas. |
+| **🧾 Facturación VeriFactu-ready** | Conversión a factura correlativa encadenada con **SHA-256**, **código QR público de verificación** (Google ZXing) y envío en 1 clic por WhatsApp/Email. |
+| **🛡️ Fichaje Legal Inalterable** | Libro horario encadenado criptográficamente con auditoría de integridad en 1 clic y exportación CSV para inspección. |
+| **📱 Multiplataforma y Offline-First** | App **Flutter** (móvil/web/escritorio) + **PWA instalable** + **Java 17 / Spring Boot 3** + **PostgreSQL (Flyway)** + **Docker & GitHub Actions CI**. |
+
+---
+
+## Stack Tecnológico
+
+**Backend y Persistencia**
+
+![Java](https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+**Multiplataforma y Frontend**
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+
+**DevOps, Seguridad e IA**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Gemini_AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+---
+
+## Contacto
+
+- 📧 **Email:** [Abel.Macias.dev@outlook.com](mailto:Abel.Macias.dev@outlook.com)
+- 💼 **GitHub:** [github.com/AbelMaciasDev](https://github.com/AbelMaciasDev)
