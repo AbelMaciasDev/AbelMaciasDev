@@ -23,7 +23,7 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 
 ---
 
-## Proyecto Estrella del Book
+## Proyectos Estrella del Book
 
 ### 🛠️ [FieldPilot](https://github.com/AbelMaciasDev/FieldPilot) · [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-10B981?style=flat-square)](https://github.com/AbelMaciasDev/FieldPilot/releases/tag/v1.0.0)
 **Copiloto de Campo Multiplataforma (Open-Core AGPL-3.0)** para empresas de oficios y servicios técnicos (climatización, fontanería, electricidad, reformas y mantenimiento).
@@ -36,6 +36,16 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 | **🛡️ Fichaje Legal Inalterable** | Libro horario encadenado criptográficamente con auditoría de integridad en 1 clic y exportación CSV para inspección. |
 | **📱 Multiplataforma y Offline-First** | App **Flutter** (móvil/web/escritorio) + **PWA instalable** + **Java 17 / Spring Boot 3** + **PostgreSQL (Flyway)** + **Docker & GitHub Actions CI**. |
 
+### 🧾 [FiscalBridge](https://github.com/AbelMaciasDev/FiscalBridge) · [![Release v1.3.0](https://img.shields.io/badge/Release-v1.3.0-10B981?style=flat-square)](https://github.com/AbelMaciasDev/FiscalBridge/releases/tag/v1.3.0)
+**Puente Fiscal Inteligente OCR + IA para Asesorías y PYMEs** (`Python · FastAPI · PostgreSQL · Docker · Flutter · Open-Core AGPL-3.0`).
+
+| Capacidad | Detalle técnico |
+| :--- | :--- |
+| **🔍 Auditoría Fiscal Algorítmica** | Validación automática de **DNI / NIE / CIF / EU VAT**, detección de duplicados mediante **SHA-256** y control de coherencia documental con OCR + IA. |
+| **📊 Modelo 303 & P&L** | Cálculo neto automatizado de ingresos, gastos deducibles, IVA repercutido/soportado, Modelo 303 y cuenta de resultados (**P&L**). |
+| **🏦 Conciliación Bancaria & Reglas PGC** | Importación y conciliación bancaria **CSV**, motor de reglas del **Plan General Contable (PGC)** y exportación directa a ERPs (**a3 / Holded / Sage**). |
+| **🔌 API, Webhooks & Copiloto Fiscal** | Arquitectura multi-tenant segura (**FastAPI + PostgreSQL + Flutter**), **API/Webhooks** para integraciones y **Copiloto Fiscal en 6 idiomas**. |
+
 ---
 
 ## Stack Tecnológico
@@ -46,6 +56,7 @@ Construyo **aplicaciones multiplataforma reales y software B2B listo para produc
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 **Multiplataforma y Frontend**
 
